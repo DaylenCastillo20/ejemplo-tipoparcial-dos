@@ -1,0 +1,1 @@
+# ejemplo-tipoparcial-dos
